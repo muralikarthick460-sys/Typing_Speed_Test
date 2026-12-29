@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Typing Speed Test</h1>
+    <label for="duration">Time:</label>
+    <select id="duration">
+      <option value="15">15 seconds</option>
+      <option value="30" selected>30 seconds</option>
+      <option value="60">60 seconds</option>
+    </select>
+    <p class="stats">
+      Time left: <b id="time">30</b>s &nbsp; WPM: <b id="wpm">0</b> &nbsp; Accuracy: <b id="accuracy">100</b>%
+    </p>
+    <div id="text"></div>
+    <label for="input">Type here (timer starts with the first key)</label>
+    <textarea id="input" rows="3" spellcheck="false" autocomplete="off"
+      autocorrect="off" autocapitalize="off"></textarea>
+    <button type="button" id="restart">Restart</button>
+    <p id="result" aria-live="polite"></p>
+    <p>Best score: <b id="best">0</b> WPM</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
